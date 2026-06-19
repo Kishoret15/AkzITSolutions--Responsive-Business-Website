@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+    <title>Luffy · Business Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">L<span>uffy</span></div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active" data-page="home">Home</a></li>
+                <li><a href="#about" data-page="about">About</a></li>
+                <li><a href="#services" data-page="services">Services</a></li>
+                <li><a href="#contact" data-page="contact">Contact</a></li>
+            </ul>
+        </nav>
+        <section id="home" class="page-section section">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Build <br>with clarity.</h1>
+                    <p>Modern business solutions for forward-thinking teams. We combine strategy, design, and technology to help you grow.</p>
+                    <a href="#contact" class="btn">
+                        Get started <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <i class="fas fa-rocket"></i>
+                    <p>digital &amp; growth</p>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="page-section section">
+            <h2>About us</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p><strong>Luffy</strong> was founded on the belief that business success comes from clear communication and human-centered design. We work with startups, scale-ups, and established companies to craft digital experiences that resonate.</p>
+                    <p>Our team combines strategists, designers, and engineers who value simplicity and impact. We're based in London, but we work with clients worldwide.</p>
+                    <p>
+                        <i class="fas fa-check-circle" style="color: royalblue;"></i> 
+                        100+ projects delivered 
+                        &nbsp;&nbsp;
+                        <i class="fas fa-check-circle" style="color: royalblue;"></i> 
+                        95% client retention
+                    </p>
+                    <br>
+                    <a href="#services" class="btn btn-outline">Explore services</a>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="number">8+</span><br>
+                        years active
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">120</span><br>
+                        happy clients
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">4.9</span><br>
+                        avg. rating
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="services" class="page-section section">
+            <h2>Our services</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <i class="fas fa-pen-fancy"></i>
+                    <h3>Brand &amp; identity</h3>
+                    <p>Visual identity, naming, and brand guidelines that tell your story with consistency and impact.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-code"></i>
+                    <h3>Web development</h3>
+                    <p>Responsive, accessible, and performant websites built with modern frameworks and best practices.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Growth strategy</h3>
+                    <p>Data-driven marketing, funnel optimization, and customer acquisition plans that deliver results.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Mobile design</h3>
+                    <p>iOS &amp; Android app design, prototyping, and user testing for flawless user experiences.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-cloud"></i>
+                    <h3>Cloud &amp; DevOps</h3>
+                    <p>Scalable infrastructure, CI/CD pipelines, and cloud-native architecture for modern applications.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Consulting</h3>
+                    <p>Fractional CTO, product advisory, and digital transformation for enterprises and growing businesses.</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="page-section section">
+            <h2>Contact</h2>
+            <div class="contact-wrap">
+                <div class="contact-info">
+                    <p>
+                        <i class="fas fa-map-pin"></i> 
+                        Chennai, Tamilnadu, India
+                    </p>
+                    <p>
+                        <i class="fas fa-phone-alt"></i> 
+                        +91 6383599088
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope"></i> 
+                        hello@luffy.co
+                    </p>
+                    <p>
+                        <i class="fas fa-clock"></i> 
+                        Mon–Fri 9:00 – 18:00
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Full name" required>
+                        <input type="email" placeholder="Email address" required>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea placeholder="Tell us about your project..." required></textarea>
+                        <button type="submit" class="btn">
+                            <i class="fas fa-paper-plane"></i> Send message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="footer-copy">
+                &copy; 2026 Luffy. All rights reserved.
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
